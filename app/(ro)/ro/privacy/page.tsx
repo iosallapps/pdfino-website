@@ -8,7 +8,7 @@ export const metadata: Metadata = pageMetadata(
   "ro",
   PATHS,
   "Politica de confidențialitate - Pdfino",
-  "Citește politica de confidențialitate Pdfino pentru iPhone și iPad: cum sunt folosite datele tale. Documentele tale se procesează pe dispozitiv și nu se încarcă niciodată.",
+  "Politica de confidențialitate Pdfino pentru iPhone și iPad: cum sunt folosite datele tale. Documentele se procesează pe dispozitiv și nu se încarcă niciodată.",
 );
 
 export default function Page() {

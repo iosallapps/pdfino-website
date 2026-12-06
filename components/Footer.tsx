@@ -21,7 +21,7 @@ const STUDIO_URL = "https://vistoapps.com";
 
 export default function Footer({ lang }: { lang: Lang }) {
   const c = COPY[lang];
-  const links = lang === "en" ? [...EN_LINKS, ...RO_LINKS] : [...RO_LINKS, ...EN_LINKS];
+  const links = lang === "en" ? EN_LINKS : RO_LINKS;
   const other = COPY[lang === "en" ? "ro" : "en"];
   return (
     <footer>
