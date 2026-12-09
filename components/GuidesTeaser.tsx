@@ -15,7 +15,7 @@ export default function GuidesTeaser() {
           lead="Step by step help for everyday PDF jobs, with the free built-in way first."
           align="center"
         />
-        <GuideCards guides={GUIDES.slice(0, HOME_GUIDE_COUNT)} />
+        <GuideCards guides={GUIDES.slice(0, HOME_GUIDE_COUNT)} readLabel="Read the guide" />
         <p className="guides-teaser-more">
           <a href={GUIDES_PATH} className="text-link">
             See all {GUIDES.length} guides

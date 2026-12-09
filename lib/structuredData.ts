@@ -1,5 +1,5 @@
 import { COPY, SITE, type Lang } from "@/lib/content";
-import { GUIDES_PATH, guidePath, type Guide } from "@/lib/guides";
+import type { Guide } from "@/lib/guides";
 
 const STUDIO = { name: "Visto Apps", url: "https://vistoapps.com", founder: "Darius Cirjan" };
 const MIN_OS = "iOS 17.0 or later, iPadOS 17.0 or later";
@@ -94,12 +94,12 @@ export function jsonLd(data: object): string {
   return JSON.stringify(data).replace(/</g, "\\u003c");
 }
 
-/** BreadcrumbList with any number of levels after the Pdfino home (English pages). */
-export function breadcrumbTrail(items: { name: string; path: string }[]) {
+/** BreadcrumbList with any number of levels after a Pdfino home (English by default). */
+export function breadcrumbTrail(items: { name: string; path: string }[], homePath = "/") {
   return {
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
-    itemListElement: [{ name: "Pdfino", path: "/" }, ...items].map((item, index) => ({
+    itemListElement: [{ name: "Pdfino", path: homePath }, ...items].map((item, index) => ({
       "@type": "ListItem",
       position: index + 1,
       name: item.name,
@@ -108,9 +108,9 @@ export function breadcrumbTrail(items: { name: string; path: string }[]) {
   };
 }
 
-/** JSON-LD for one guide: the article, its built-in HowTo and the visible FAQ. */
-export function guideStructuredData(guide: Guide, lastModified: string) {
-  const url = `${SITE.url}${guidePath(guide.slug)}`;
+/** JSON-LD for one guide in one language: the article, its built-in HowTo and the visible FAQ. */
+export function guideStructuredData(guide: Guide, lastModified: string, path: string, inLanguage: string) {
+  const url = `${SITE.url}${path}`;
   return {
     "@context": "https://schema.org",
     "@graph": [
@@ -121,7 +121,7 @@ export function guideStructuredData(guide: Guide, lastModified: string) {
         description: guide.description,
         url,
         mainEntityOfPage: url,
-        inLanguage: "en",
+        inLanguage,
         dateModified: lastModified,
         image: `${SITE.url}/og.png`,
         author: { "@id": orgId },
@@ -133,7 +133,7 @@ export function guideStructuredData(guide: Guide, lastModified: string) {
         "@id": `${url}#howto`,
         name: guide.h1,
         description: guide.builtIn.intro,
-        inLanguage: "en",
+        inLanguage,
         step: guide.builtIn.steps.map((text, index) => ({
           "@type": "HowToStep",
           position: index + 1,
@@ -144,7 +144,7 @@ export function guideStructuredData(guide: Guide, lastModified: string) {
       {
         "@type": "FAQPage",
         "@id": `${url}#faq`,
-        inLanguage: "en",
+        inLanguage,
         mainEntity: guide.faqs.map((faq) => ({
           "@type": "Question",
           name: faq.question,
@@ -155,9 +155,16 @@ export function guideStructuredData(guide: Guide, lastModified: string) {
   };
 }
 
-/** JSON-LD for the guides index: a CollectionPage listing every guide. */
-export function guidesIndexStructuredData(guides: Guide[], name: string, description: string) {
-  const url = `${SITE.url}${GUIDES_PATH}`;
+/** JSON-LD for a guides index: a CollectionPage listing every guide in that language. */
+export function guidesIndexStructuredData(
+  guides: Guide[],
+  name: string,
+  description: string,
+  path: string,
+  inLanguage: string,
+  guidePathOf: (guide: Guide) => string,
+) {
+  const url = `${SITE.url}${path}`;
   return {
     "@context": "https://schema.org",
     "@type": "CollectionPage",
@@ -165,7 +172,7 @@ export function guidesIndexStructuredData(guides: Guide[], name: string, descrip
     url,
     name,
     description,
-    inLanguage: "en",
+    inLanguage,
     publisher: { "@id": orgId },
     mainEntity: {
       "@type": "ItemList",
@@ -173,7 +180,7 @@ export function guidesIndexStructuredData(guides: Guide[], name: string, descrip
         "@type": "ListItem",
         position: index + 1,
         name: guide.h1,
-        url: `${SITE.url}${guidePath(guide.slug)}`,
+        url: `${SITE.url}${guidePathOf(guide)}`,
       })),
     },
   };

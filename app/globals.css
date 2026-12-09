@@ -404,3 +404,13 @@ footer { position: relative; margin-top: 20px; background: rgba(12, 3, 8, .6); b
 /* overscroll: the aurora stretches from its bottom edge while iOS rubber-bands the top
    (--osy set by components/Overscroll.tsx) */
 .animated-bg { transform-origin: 50% 100%; scale: 1 calc(1 + var(--osy, 0) / 1500); }
+
+/* ---------- guide language switcher ---------- */
+.guide-langs { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 10px; margin: 0 0 22px; font-size: 13.5px; }
+.guide-langs-label { color: var(--text-3); font-weight: 600; }
+.guide-langs ul { display: flex; flex-wrap: wrap; flex: 1 1 0; min-width: 0; gap: 6px; margin: 0; padding: 0; list-style: none; }
+.guide-langs a, .guide-langs span[aria-current] { display: inline-block; padding: 4px 11px; border-radius: 999px; border: 1px solid var(--glass-line); text-decoration: none; color: var(--text-2); }
+.guide-langs a:hover { color: var(--text); background: rgba(255,255,255,.08); }
+.guide-langs span[aria-current] { color: var(--text); background: rgba(255,255,255,.12); }
+/* Japanese headings break between phrases, not inside words. */
+:lang(ja) :is(h1, h2, h3) { word-break: auto-phrase; }

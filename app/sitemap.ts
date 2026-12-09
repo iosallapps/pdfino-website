@@ -1,6 +1,7 @@
 import type { MetadataRoute } from "next";
 import { SITE } from "@/lib/content";
-import { GUIDES, GUIDES_PATH, GUIDES_UPDATED, guidePath } from "@/lib/guides";
+import { GUIDES, GUIDES_UPDATED } from "@/lib/guides";
+import { guideTranslations, hreflangMap, indexTranslations, type Translation } from "@/lib/guideLocales";
 
 export const dynamic = "force-static";
 
@@ -15,15 +16,19 @@ const PAGES: Pair[] = [
   { en: "/terms.html", ro: "/ro/terms.html", priority: 0.3, changeFrequency: "yearly" },
 ];
 
-/** English-only pages: the guides index and every guide. No hreflang until they are translated. */
-const GUIDE_ENTRIES: MetadataRoute.Sitemap = [GUIDES_PATH, ...GUIDES.map((guide) => guidePath(guide.slug))].map((path) => ({
-  url: `${SITE.url}${path}`,
-  lastModified: GUIDES_UPDATED,
-  changeFrequency: "monthly",
-  priority: path === GUIDES_PATH ? 0.7 : 0.8,
-}));
+/** One sitemap entry per translation, each listing the whole cluster (itself included) plus x-default. */
+function cluster(translations: Translation[], priority: number): MetadataRoute.Sitemap {
+  const languages = hreflangMap(translations, SITE.url);
+  return translations.map((t) => ({
+    url: `${SITE.url}${t.path}`,
+    lastModified: GUIDES_UPDATED,
+    changeFrequency: "monthly",
+    priority: t.lang === "en" ? priority : Math.max(priority - 0.1, 0.1),
+    alternates: { languages },
+  }));
+}
 
-/** Every URL in both languages, each with hreflang alternates to its sibling, then the English-only guides. */
+/** Home and legal pages in both languages, then every guides index and guide in every language. */
 export default function sitemap(): MetadataRoute.Sitemap {
   const pairs: MetadataRoute.Sitemap = PAGES.flatMap((page) =>
     (["en", "ro"] as const).map((lang) => ({
@@ -36,5 +41,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
       },
     })),
   );
-  return [...pairs, ...GUIDE_ENTRIES];
+  const guides = [cluster(indexTranslations(), 0.7), ...GUIDES.map((guide) => cluster(guideTranslations(guide.id), 0.8))].flat();
+  return [...pairs, ...guides];
 }

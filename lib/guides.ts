@@ -1,4 +1,5 @@
-// English "how to" guides for PDF jobs on iPhone (English only for now).
+// English "how to" guides for PDF jobs on iPhone. They are the source for every translation
+// in lib/guide-l10n/: same facts, same structure, local search phrasing.
 //
 // Built-in iOS steps follow Apple's iPhone User Guide for iOS 26 (Preview, Notes, Markup).
 // Every Pdfino claim was checked against the app's code on origin/main: tool names come from
@@ -15,6 +16,9 @@ export type GuideMethod = {
 };
 
 export type Guide = {
+  /** Stable id shared by every translation of a guide: the English slug. `related` lists ids. */
+  id: string;
+  /** URL slug in the page's language. */
   slug: string;
   /** Short name for cards and links. */
   name: string;
@@ -36,14 +40,15 @@ export type Guide = {
   related: string[];
 };
 
+/** The copy of a guides index page (one per language). `h1` may mark its accent run with **. */
+export type GuidesIndexCopy = { title: string; description: string; h1: string; lead: string };
+
 export const GUIDES_PATH = "/guides/";
-/** Trailing slash: the build copies each guide to guides/<slug>/index.html, a real file on GitHub Pages. */
-export const guidePath = (slug: string) => `/guides/${slug}/`;
 
 /** Apple's own wording for where Preview lives, reused by several guides. */
 const OPEN_IN_PREVIEW = "Open the Preview app and open your PDF. If it is in Files, find it there first.";
 
-export const GUIDES: Guide[] = [
+const EN_GUIDES: Omit<Guide, "id">[] = [
   {
     slug: "scan-document-iphone",
     name: "Scan a document to PDF",
@@ -682,17 +687,16 @@ export const GUIDES: Guide[] = [
   },
 ];
 
-export const GUIDES_INDEX = {
+/** The English guides. The English slug is also the id that ties translations together. */
+export const GUIDES: Guide[] = EN_GUIDES.map((guide) => ({ ...guide, id: guide.slug }));
+
+export const GUIDES_INDEX: GuidesIndexCopy = {
   title: "iPhone PDF Guides: Scan, Sign, Compress and More",
   description:
     "Step by step guides for PDF jobs on iPhone: scan, sign, compress, merge, fill forms, convert photos, add a password and remove pages.",
   h1: "PDF guides for **iPhone.**",
   lead: "Clear steps for the PDF jobs people search for most. Each guide shows the free way built into iOS first, then the faster way with Pdfino.",
 };
-
-export function findGuide(slug: string): Guide | undefined {
-  return GUIDES.find((guide) => guide.slug === slug);
-}
 
 /** Words a reader sees on the page, for the report. */
 export function guideWordCount(guide: Guide): number {

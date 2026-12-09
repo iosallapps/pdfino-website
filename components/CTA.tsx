@@ -2,8 +2,9 @@ import AppStoreBadge from "@/components/ui/AppStoreBadge";
 import Highlighted from "@/components/ui/Highlighted";
 import { COPY, type Lang } from "@/lib/content";
 
-export default function CTA({ lang }: { lang: Lang }) {
-  const c = COPY[lang].cta;
+/** Closing call to action. The guide languages without a home pass their own copy. */
+export default function CTA({ lang = "en", copy }: { lang?: Lang; copy?: { title: string; lead: string; badgeAlt: string } }) {
+  const c = copy ?? { ...COPY[lang].cta, badgeAlt: COPY[lang].ui.badgeAlt };
   return (
     <section className="cta-section">
       <div className="container">
@@ -14,7 +15,7 @@ export default function CTA({ lang }: { lang: Lang }) {
         </h2>
         <p>{c.lead}</p>
         <div className="cta-buttons">
-          <AppStoreBadge size="lg" lang={lang} />
+          <AppStoreBadge size="lg" alt={c.badgeAlt} />
         </div>
       </div>
     </section>

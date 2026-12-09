@@ -3,16 +3,16 @@
 import { useEffect, useState } from "react";
 import Link from "next/link";
 import BrandMark from "@/components/ui/BrandMark";
-import { COPY, SITE, type Lang } from "@/lib/content";
-import { GUIDES_PATH } from "@/lib/guides";
-
-const NAV_IDS = ["features", "tools", "privacy", "faq"] as const;
+import { SITE } from "@/lib/content";
 
 const SCROLL_THRESHOLD = 8;
 
-export default function Header({ lang }: { lang: Lang }) {
-  const c = COPY[lang];
-  const other = COPY[lang === "en" ? "ro" : "en"];
+/** One header link. `hrefLang`/`lang` mark a link into another language; `plain` skips client routing. */
+export type NavItem = { href: string; label: string; hrefLang?: string; lang?: string; className?: string; plain?: boolean };
+
+export type HeaderProps = { homePath: string; homeLabel: string; menuLabel: string; getApp: string; items: NavItem[] };
+
+export default function Header({ homePath, homeLabel, menuLabel, getApp, items }: HeaderProps) {
   const [open, setOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
 
@@ -26,11 +26,11 @@ export default function Header({ lang }: { lang: Lang }) {
   return (
     <header className={`${scrolled ? "is-scrolled" : ""} ${open ? "menu-open" : ""}`.trim()}>
       <div className="container">
-        <BrandMark lang={lang} />
+        <BrandMark href={homePath} label={homeLabel} />
         <button
           type="button"
           className="mobile-menu-btn"
-          aria-label={c.ui.menu}
+          aria-label={menuLabel}
           aria-expanded={open}
           aria-controls="main-nav"
           onClick={() => setOpen((value) => !value)}
@@ -43,27 +43,23 @@ export default function Header({ lang }: { lang: Lang }) {
         </button>
         <nav aria-label="Main" id="main-nav">
           <ul className="nav-links">
-            {NAV_IDS.map((id) => (
-              <li key={id}>
-                <Link href={`${c.homePath}#${id}`} onClick={() => setOpen(false)}>
-                  {c.ui.nav[id]}
-                </Link>
+            {items.map((item) => (
+              <li key={item.href}>
+                {item.plain ? (
+                  <a href={item.href} hrefLang={item.hrefLang} lang={item.lang} className={item.className}>
+                    {item.label}
+                  </a>
+                ) : (
+                  <Link href={item.href} onClick={() => setOpen(false)}>
+                    {item.label}
+                  </Link>
+                )}
               </li>
             ))}
-            {lang === "en" && (
-              <li>
-                <a href={GUIDES_PATH}>Guides</a>
-              </li>
-            )}
-            <li>
-              <a href={other.homePath} hrefLang={other.htmlLang} lang={other.htmlLang} className="lang-switch">
-                {c.ui.switchLabel}
-              </a>
-            </li>
           </ul>
         </nav>
         <a href={SITE.appStoreUrl} target="_blank" rel="noopener noreferrer" className="btn-glow btn-sm nav-cta">
-          {c.ui.getApp}
+          {getApp}
         </a>
       </div>
     </header>

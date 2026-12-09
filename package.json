@@ -4,7 +4,7 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
-    "build": "next build && cp out/ro.html out/ro/index.html && cp out/guides.html out/guides/index.html && for f in out/guides/*.html; do [ \"$f\" = out/guides/index.html ] || { mkdir -p \"${f%.html}\" && cp \"$f\" \"${f%.html}/index.html\"; }; done",
+    "build": "next build && node scripts/postbuild.mjs",
     "start": "next start",
     "lint": "eslint"
   },

@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { COPY, SITE, type Lang } from "@/lib/content";
+import { hreflangMap, type GuideLocale, type Translation } from "@/lib/guideLocales";
 
 export const ALT_LANG: Record<Lang, Lang> = { en: "ro", ro: "en" };
 
@@ -54,21 +55,27 @@ export function baseMetadata(lang: Lang): Metadata {
   };
 }
 
-/** Metadata for an English-only page (the guides): canonical only, no Romanian alternate. */
-export function englishOnlyMetadata(path: string, title: string, description: string, type: "website" | "article" = "article"): Metadata {
-  const c = COPY.en;
+/** Metadata for a guide page or guides index: canonical plus the full hreflang cluster of its translations. */
+export function guideMetadata(
+  locale: GuideLocale,
+  path: string,
+  title: string,
+  description: string,
+  translations: Translation[],
+  type: "website" | "article" = "article",
+): Metadata {
   return {
     title: { absolute: title },
     description,
-    alternates: { canonical: path },
+    alternates: { canonical: path, languages: hreflangMap(translations) },
     openGraph: {
       title,
       description,
       url: path,
       siteName: "Pdfino",
-      locale: c.seo.ogLocale,
+      locale: locale.ogLocale,
       type,
-      images: [{ ...OG_IMAGE, alt: c.seo.ogAlt }],
+      images: [{ ...OG_IMAGE, alt: locale.lang === "en" || locale.lang === "ro" ? COPY[locale.lang].seo.ogAlt : "Pdfino" }],
     },
     twitter: { card: "summary_large_image", title, description, images: [OG_IMAGE.url] },
   };

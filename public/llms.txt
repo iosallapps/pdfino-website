@@ -2,7 +2,7 @@
 
 > Pdfino is an iPhone and iPad app with 39 PDF tools, by Visto Apps (https://vistoapps.com). It compresses PDF file size, and scans, merges, splits, signs, fills, protects, redacts and converts PDFs on the device, with no account and no file uploaded to a Pdfino server.
 
-Platforms: iOS and iPadOS 17.0 or later. Price model: free to download, with ads and daily limits; a subscription removes the limits and the ads, and the App Store shows the price for your region. Available in English and Romanian on this site.
+Platforms: iOS and iPadOS 17.0 or later. Price model: free to download, with ads and daily limits; a subscription removes the limits and the ads, and the App Store shows the price for your region. The site is in English and Romanian; the iPhone guides are also in German, French, Spanish, Italian, Brazilian Portuguese, Japanese, Korean, Dutch, Polish and Turkish.
 
 ## Pages
 - [Home (English)](https://pdfino.com/)
@@ -24,6 +24,130 @@ Step by step iPhone guides. Each shows the free built-in iOS 26 method first, th
 - [How to fill out a PDF form on iPhone](https://pdfino.com/guides/fill-pdf-form-iphone/): Preview form filling and AutoFill, fixes for forms you cannot fill, then Pdfino's Fill Forms.
 - [How to password protect a PDF on iPhone](https://pdfino.com/guides/password-protect-pdf-iphone/): Lock in Preview, then Pdfino's Protect PDF and Unlock PDF (needs the known password).
 - [How to remove pages from a PDF on iPhone](https://pdfino.com/guides/remove-pages-pdf-iphone/): Delete Page in Preview, then Pdfino's Delete Pages, Extract Pages and Reorder Pages.
+
+## Guides in other languages
+The same eight guides, written natively for each language (same facts as the English guides).
+
+### Română (ro)
+- [Ghiduri PDF pentru iPhone.](https://pdfino.com/ro/guides/)
+- [Cum scanezi documente în PDF pe iPhone](https://pdfino.com/ro/guides/scanare-documente-iphone/)
+- [Cum semnezi un PDF pe iPhone](https://pdfino.com/ro/guides/semnare-pdf-iphone/)
+- [Cum comprimi un PDF pe iPhone](https://pdfino.com/ro/guides/comprimare-pdf-iphone/)
+- [Cum unești fișiere PDF pe iPhone](https://pdfino.com/ro/guides/unire-pdf-iphone/)
+- [Cum transformi o poză în PDF pe iPhone](https://pdfino.com/ro/guides/transformare-poza-in-pdf-iphone/)
+- [Cum completezi un formular PDF pe iPhone](https://pdfino.com/ro/guides/completare-formular-pdf-iphone/)
+- [Cum protejezi un PDF cu parolă pe iPhone](https://pdfino.com/ro/guides/protejare-pdf-cu-parola-iphone/)
+- [Cum ștergi pagini dintr-un PDF pe iPhone](https://pdfino.com/ro/guides/stergere-pagini-pdf-iphone/)
+
+### Deutsch (de)
+- [PDF-Ratgeber fürs iPhone.](https://pdfino.com/de/guides/)
+- [Dokument scannen mit dem iPhone: so erstellst du ein PDF](https://pdfino.com/de/guides/dokument-scannen-iphone/)
+- [PDF unterschreiben mit dem iPhone](https://pdfino.com/de/guides/pdf-unterschreiben-iphone/)
+- [PDF verkleinern auf dem iPhone](https://pdfino.com/de/guides/pdf-verkleinern-iphone/)
+- [PDF zusammenfügen auf dem iPhone](https://pdfino.com/de/guides/pdf-zusammenfuegen-iphone/)
+- [Foto in PDF umwandeln auf dem iPhone](https://pdfino.com/de/guides/foto-in-pdf-umwandeln-iphone/)
+- [PDF ausfüllen auf dem iPhone](https://pdfino.com/de/guides/pdf-ausfuellen-iphone/)
+- [PDF mit Passwort schützen auf dem iPhone](https://pdfino.com/de/guides/pdf-mit-passwort-schuetzen-iphone/)
+- [PDF-Seiten löschen auf dem iPhone](https://pdfino.com/de/guides/pdf-seiten-loeschen-iphone/)
+
+### Français (fr)
+- [Guides PDF pour iPhone.](https://pdfino.com/fr/guides/)
+- [Comment scanner un document sur iPhone en PDF](https://pdfino.com/fr/guides/scanner-document-iphone/)
+- [Comment signer un PDF sur iPhone](https://pdfino.com/fr/guides/signer-pdf-iphone/)
+- [Comment compresser un PDF sur iPhone](https://pdfino.com/fr/guides/compresser-pdf-iphone/)
+- [Comment fusionner des PDF sur iPhone](https://pdfino.com/fr/guides/fusionner-pdf-iphone/)
+- [Comment convertir une photo en PDF sur iPhone](https://pdfino.com/fr/guides/convertir-photo-en-pdf-iphone/)
+- [Comment remplir un PDF sur iPhone](https://pdfino.com/fr/guides/remplir-pdf-iphone/)
+- [Comment protéger un PDF par mot de passe sur iPhone](https://pdfino.com/fr/guides/proteger-pdf-mot-de-passe-iphone/)
+- [Comment supprimer une page d’un PDF sur iPhone](https://pdfino.com/fr/guides/supprimer-page-pdf-iphone/)
+
+### Español (es)
+- [Guías de PDF para iPhone.](https://pdfino.com/es/guides/)
+- [Cómo escanear un documento con el iPhone y crear un PDF](https://pdfino.com/es/guides/escanear-documento-iphone/)
+- [Cómo firmar un PDF con el iPhone](https://pdfino.com/es/guides/firmar-pdf-iphone/)
+- [Cómo comprimir un PDF con el iPhone](https://pdfino.com/es/guides/comprimir-pdf-iphone/)
+- [Cómo unir PDF con el iPhone](https://pdfino.com/es/guides/unir-pdf-iphone/)
+- [Cómo convertir una foto a PDF con el iPhone](https://pdfino.com/es/guides/convertir-foto-a-pdf-iphone/)
+- [Cómo rellenar un PDF con el iPhone](https://pdfino.com/es/guides/rellenar-pdf-iphone/)
+- [Cómo poner contraseña a un PDF con el iPhone](https://pdfino.com/es/guides/poner-contrasena-pdf-iphone/)
+- [Cómo eliminar páginas de un PDF con el iPhone](https://pdfino.com/es/guides/eliminar-paginas-pdf-iphone/)
+
+### Italiano (it)
+- [Guide PDF per iPhone.](https://pdfino.com/it/guides/)
+- [Come scansionare documenti su iPhone in PDF](https://pdfino.com/it/guides/scansionare-documenti-iphone/)
+- [Come firmare un PDF su iPhone](https://pdfino.com/it/guides/firmare-pdf-iphone/)
+- [Come comprimere un PDF su iPhone](https://pdfino.com/it/guides/comprimere-pdf-iphone/)
+- [Come unire file PDF su iPhone](https://pdfino.com/it/guides/unire-pdf-iphone/)
+- [Come trasformare una foto in PDF su iPhone](https://pdfino.com/it/guides/trasformare-foto-in-pdf-iphone/)
+- [Come compilare un PDF su iPhone](https://pdfino.com/it/guides/compilare-pdf-iphone/)
+- [Come proteggere un PDF con password su iPhone](https://pdfino.com/it/guides/proteggere-pdf-con-password-iphone/)
+- [Come eliminare pagine da un PDF su iPhone](https://pdfino.com/it/guides/eliminare-pagine-pdf-iphone/)
+
+### Português (Brasil) (pt-BR)
+- [Guias de PDF para iPhone.](https://pdfino.com/pt-br/guides/)
+- [Como escanear um documento no iPhone e criar um PDF](https://pdfino.com/pt-br/guides/escanear-documento-iphone/)
+- [Como assinar um PDF no iPhone](https://pdfino.com/pt-br/guides/assinar-pdf-iphone/)
+- [Como comprimir um PDF no iPhone](https://pdfino.com/pt-br/guides/comprimir-pdf-iphone/)
+- [Como juntar arquivos PDF no iPhone](https://pdfino.com/pt-br/guides/juntar-pdf-iphone/)
+- [Como transformar uma foto em PDF no iPhone](https://pdfino.com/pt-br/guides/transformar-foto-em-pdf-iphone/)
+- [Como preencher um PDF no iPhone](https://pdfino.com/pt-br/guides/preencher-pdf-iphone/)
+- [Como colocar senha em um PDF no iPhone](https://pdfino.com/pt-br/guides/colocar-senha-em-pdf-iphone/)
+- [Como excluir páginas de um PDF no iPhone](https://pdfino.com/pt-br/guides/excluir-pagina-pdf-iphone/)
+
+### 日本語 (ja)
+- [iPhoneのPDFガイド](https://pdfino.com/ja/guides/)
+- [iPhoneで書類をスキャンしてPDFにする方法](https://pdfino.com/ja/guides/scan-document-iphone/)
+- [iPhoneでPDFに署名する方法](https://pdfino.com/ja/guides/sign-pdf-iphone/)
+- [iPhoneでPDFを圧縮して容量を小さくする方法](https://pdfino.com/ja/guides/compress-pdf-iphone/)
+- [iPhoneでPDFを結合する方法](https://pdfino.com/ja/guides/merge-pdf-iphone/)
+- [iPhoneで写真をPDFに変換する方法](https://pdfino.com/ja/guides/photo-to-pdf-iphone/)
+- [iPhoneでPDFフォームに記入する方法](https://pdfino.com/ja/guides/fill-pdf-form-iphone/)
+- [iPhoneでPDFにパスワードを設定する方法](https://pdfino.com/ja/guides/password-protect-pdf-iphone/)
+- [iPhoneでPDFのページを削除する方法](https://pdfino.com/ja/guides/remove-pages-pdf-iphone/)
+
+### 한국어 (ko)
+- [아이폰 PDF 가이드](https://pdfino.com/ko/guides/)
+- [아이폰으로 문서를 스캔해서 PDF로 만드는 방법](https://pdfino.com/ko/guides/scan-document-iphone/)
+- [아이폰으로 PDF에 서명하는 방법](https://pdfino.com/ko/guides/sign-pdf-iphone/)
+- [아이폰에서 PDF 용량 줄이는 방법](https://pdfino.com/ko/guides/compress-pdf-iphone/)
+- [아이폰에서 PDF 합치는 방법](https://pdfino.com/ko/guides/merge-pdf-iphone/)
+- [아이폰에서 사진을 PDF로 변환하는 방법](https://pdfino.com/ko/guides/photo-to-pdf-iphone/)
+- [아이폰에서 PDF 양식 작성하는 방법](https://pdfino.com/ko/guides/fill-pdf-form-iphone/)
+- [아이폰에서 PDF에 암호 설정하는 방법](https://pdfino.com/ko/guides/password-protect-pdf-iphone/)
+- [아이폰에서 PDF 페이지 삭제하는 방법](https://pdfino.com/ko/guides/remove-pages-pdf-iphone/)
+
+### Nederlands (nl)
+- [Pdf-handleidingen voor de iPhone.](https://pdfino.com/nl/guides/)
+- [Document scannen met de iPhone: zo maak je een pdf](https://pdfino.com/nl/guides/document-scannen-iphone/)
+- [Pdf ondertekenen op de iPhone](https://pdfino.com/nl/guides/pdf-ondertekenen-iphone/)
+- [Pdf verkleinen op de iPhone](https://pdfino.com/nl/guides/pdf-verkleinen-iphone/)
+- [Pdf samenvoegen op de iPhone](https://pdfino.com/nl/guides/pdf-samenvoegen-iphone/)
+- [Foto naar pdf op de iPhone](https://pdfino.com/nl/guides/foto-naar-pdf-iphone/)
+- [Pdf invullen op de iPhone](https://pdfino.com/nl/guides/pdf-invullen-iphone/)
+- [Pdf beveiligen met wachtwoord op de iPhone](https://pdfino.com/nl/guides/pdf-beveiligen-met-wachtwoord-iphone/)
+- [Pdf pagina verwijderen op de iPhone](https://pdfino.com/nl/guides/pdf-pagina-verwijderen-iphone/)
+
+### Polski (pl)
+- [Poradniki PDF na iPhone’a.](https://pdfino.com/pl/guides/)
+- [Skanowanie dokumentów na iPhonie: jak zrobić PDF](https://pdfino.com/pl/guides/skanowanie-dokumentow-iphone/)
+- [Jak podpisać PDF na iPhonie](https://pdfino.com/pl/guides/podpisac-pdf-iphone/)
+- [Jak zmniejszyć PDF na iPhonie](https://pdfino.com/pl/guides/zmniejszyc-pdf-iphone/)
+- [Jak połączyć pliki PDF na iPhonie](https://pdfino.com/pl/guides/polaczyc-pliki-pdf-iphone/)
+- [Zdjęcie do PDF na iPhonie: jak je zamienić](https://pdfino.com/pl/guides/zdjecie-do-pdf-iphone/)
+- [Jak wypełnić PDF na iPhonie](https://pdfino.com/pl/guides/wypelnic-pdf-iphone/)
+- [Jak zabezpieczyć PDF hasłem na iPhonie](https://pdfino.com/pl/guides/zabezpieczyc-pdf-haslem-iphone/)
+- [Jak usunąć stronę z PDF na iPhonie](https://pdfino.com/pl/guides/usunac-strone-z-pdf-iphone/)
+
+### Türkçe (tr)
+- [iPhone için PDF rehberleri.](https://pdfino.com/tr/guides/)
+- [iPhone’da belge tarama: belgeyi PDF olarak kaydetme](https://pdfino.com/tr/guides/iphone-belge-tarama/)
+- [iPhone’da PDF imzalama](https://pdfino.com/tr/guides/iphone-pdf-imzalama/)
+- [iPhone’da PDF sıkıştırma](https://pdfino.com/tr/guides/iphone-pdf-sikistirma/)
+- [iPhone’da PDF birleştirme](https://pdfino.com/tr/guides/iphone-pdf-birlestirme/)
+- [iPhone fotoğrafı PDF yapma](https://pdfino.com/tr/guides/iphone-fotografi-pdf-yapma/)
+- [iPhone’da PDF formu doldurma](https://pdfino.com/tr/guides/iphone-pdf-doldurma/)
+- [iPhone’da PDF şifre koyma](https://pdfino.com/tr/guides/iphone-pdf-sifre-koyma/)
+- [iPhone’da PDF sayfa silme](https://pdfino.com/tr/guides/iphone-pdf-sayfa-silme/)
 
 ## Limits
 Pdfino does not edit the existing text of a PDF. It fills form fields, annotates, signs, redacts and works with pages.

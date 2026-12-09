@@ -1,25 +1,25 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import GuidePage from "@/components/GuidePage";
-import { GUIDES, findGuide, guidePath } from "@/lib/guides";
-import { englishOnlyMetadata } from "@/lib/seo";
+import { findLocalizedGuide } from "@/lib/guideLocales";
+import { guidePageMetadata, guideSlugParams } from "@/lib/guideRoutes";
+
+const LANG = "en";
 
 export const dynamicParams = false;
 
 export function generateStaticParams() {
-  return GUIDES.map((guide) => ({ slug: guide.slug }));
+  return guideSlugParams(LANG);
 }
 
 type Props = { params: Promise<{ slug: string }> };
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
-  const guide = findGuide((await params).slug);
-  if (!guide) return {};
-  return englishOnlyMetadata(guidePath(guide.slug), guide.title, guide.description);
+  return guidePageMetadata(LANG, (await params).slug);
 }
 
 export default async function Page({ params }: Props) {
-  const guide = findGuide((await params).slug);
+  const guide = findLocalizedGuide(LANG, (await params).slug);
   if (!guide) notFound();
-  return <GuidePage guide={guide} />;
+  return <GuidePage lang={LANG} guide={guide} />;
 }
