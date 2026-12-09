@@ -1,6 +1,7 @@
 import AppStoreBadge from "@/components/ui/AppStoreBadge";
 import BrandMark from "@/components/ui/BrandMark";
 import { COPY, SITE, type Lang } from "@/lib/content";
+import { GUIDES, GUIDES_PATH, guidePath } from "@/lib/guides";
 
 const EN_LINKS = [
   { href: "/privacy.html", label: "Privacy Policy", lang: "en" },
@@ -26,12 +27,26 @@ export default function Footer({ lang }: { lang: Lang }) {
   return (
     <footer>
       <div className="container">
-        <div className="footer-content">
+        <div className={`footer-content${lang === "en" ? " has-guides" : ""}`}>
           <div className="footer-section">
             <BrandMark lang={lang} />
             <p style={{ marginTop: 16 }}>{c.ui.footerBlurb}</p>
             <AppStoreBadge size="sm" lang={lang} />
           </div>
+          {lang === "en" && (
+            <nav className="footer-section" aria-label="Guides">
+              <h2>
+                <a href={GUIDES_PATH}>Guides</a>
+              </h2>
+              <ul>
+                {GUIDES.map((guide) => (
+                  <li key={guide.slug}>
+                    <a href={guidePath(guide.slug)}>{guide.name}</a>
+                  </li>
+                ))}
+              </ul>
+            </nav>
+          )}
           <nav className="footer-section" aria-label={c.ui.legal}>
             <h2>{c.ui.legal}</h2>
             <ul>

@@ -53,3 +53,23 @@ export function baseMetadata(lang: Lang): Metadata {
     robots: { index: true, follow: true },
   };
 }
+
+/** Metadata for an English-only page (the guides): canonical only, no Romanian alternate. */
+export function englishOnlyMetadata(path: string, title: string, description: string, type: "website" | "article" = "article"): Metadata {
+  const c = COPY.en;
+  return {
+    title: { absolute: title },
+    description,
+    alternates: { canonical: path },
+    openGraph: {
+      title,
+      description,
+      url: path,
+      siteName: "Pdfino",
+      locale: c.seo.ogLocale,
+      type,
+      images: [{ ...OG_IMAGE, alt: c.seo.ogAlt }],
+    },
+    twitter: { card: "summary_large_image", title, description, images: [OG_IMAGE.url] },
+  };
+}

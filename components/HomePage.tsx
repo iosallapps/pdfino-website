@@ -3,6 +3,7 @@ import Showcases from "@/components/Showcases";
 import Tools from "@/components/Tools";
 import Privacy from "@/components/Privacy";
 import FAQ from "@/components/FAQ";
+import GuidesTeaser from "@/components/GuidesTeaser";
 import CTA from "@/components/CTA";
 import JsonLd from "@/components/JsonLd";
 import { homeStructuredData } from "@/lib/structuredData";
@@ -25,6 +26,7 @@ export default function HomePage({ lang }: { lang: Lang }) {
       <Showcases lang={lang} />
       <Tools lang={lang} />
       <Privacy lang={lang} />
+      {lang === "en" && <GuidesTeaser />}
       <FAQ lang={lang} />
       <CTA lang={lang} />
     </>

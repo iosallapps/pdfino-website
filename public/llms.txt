@@ -13,5 +13,20 @@ Platforms: iOS and iPadOS 17.0 or later. Price model: free to download, with ads
 - [Termeni de utilizare](https://pdfino.com/ro/terms.html)
 - [App Store](https://apps.apple.com/app/id6748689545)
 
+## Guides (English)
+Step by step iPhone guides. Each shows the free built-in iOS 26 method first, then the Pdfino way.
+- [All guides](https://pdfino.com/guides/)
+- [How to scan a document to PDF on iPhone](https://pdfino.com/guides/scan-document-iphone/): Notes and Preview scanners, then Pdfino's Scan PDF with four filters and OCR.
+- [How to sign a PDF on iPhone](https://pdfino.com/guides/sign-pdf-iphone/): free Markup signature in Preview or Files, then Pdfino's E-Sign PDF with up to five saved signatures.
+- [How to compress a PDF on iPhone](https://pdfino.com/guides/compress-pdf-iphone/): Preview's export size slider on iOS 26, then Pdfino's Compress PDF with five levels and batches.
+- [How to merge PDF files on iPhone](https://pdfino.com/guides/merge-pdf-iphone/): Create PDF in Files and Insert from File in Preview, then Pdfino's Merge PDFs with drag to order.
+- [How to convert a photo to PDF on iPhone](https://pdfino.com/guides/photo-to-pdf-iphone/): Create PDF in Files and the Print trick, then Pdfino's Images to PDF.
+- [How to fill out a PDF form on iPhone](https://pdfino.com/guides/fill-pdf-form-iphone/): Preview form filling and AutoFill, fixes for forms you cannot fill, then Pdfino's Fill Forms.
+- [How to password protect a PDF on iPhone](https://pdfino.com/guides/password-protect-pdf-iphone/): Lock in Preview, then Pdfino's Protect PDF and Unlock PDF (needs the known password).
+- [How to remove pages from a PDF on iPhone](https://pdfino.com/guides/remove-pages-pdf-iphone/): Delete Page in Preview, then Pdfino's Delete Pages, Extract Pages and Reorder Pages.
+
+## Limits
+Pdfino does not edit the existing text of a PDF. It fills form fields, annotates, signs, redacts and works with pages.
+
 ## Contact
 iosallapps@gmail.com

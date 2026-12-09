@@ -4,6 +4,7 @@ import { useEffect, useState } from "react";
 import Link from "next/link";
 import BrandMark from "@/components/ui/BrandMark";
 import { COPY, SITE, type Lang } from "@/lib/content";
+import { GUIDES_PATH } from "@/lib/guides";
 
 const NAV_IDS = ["features", "tools", "privacy", "faq"] as const;
 
@@ -49,6 +50,11 @@ export default function Header({ lang }: { lang: Lang }) {
                 </Link>
               </li>
             ))}
+            {lang === "en" && (
+              <li>
+                <a href={GUIDES_PATH}>Guides</a>
+              </li>
+            )}
             <li>
               <a href={other.homePath} hrefLang={other.htmlLang} lang={other.htmlLang} className="lang-switch">
                 {c.ui.switchLabel}
