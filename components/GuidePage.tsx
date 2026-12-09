@@ -95,7 +95,7 @@ export default function GuidePage({ lang, guide }: { lang: GuideLang; guide: Gui
       <article className="guide-page">
         <Breadcrumb locale={locale} guide={guide} />
         <LanguageSwitcher current={lang} label={ui.language} translations={guideTranslations(guide.id)} />
-        <header className="guide-head">
+        <div className="guide-head">
           <span className="section-label">{ui.eyebrow}</span>
           <h1>{guide.h1}</h1>
           {guide.intro.map((paragraph) => (
@@ -104,7 +104,7 @@ export default function GuidePage({ lang, guide }: { lang: GuideLang; guide: Gui
             </p>
           ))}
           <p className="guide-updated">{updatedLabel(locale, GUIDES_UPDATED)}</p>
-        </header>
+        </div>
         <Method method={guide.builtIn} stepIds />
         {guide.alternative && <Method method={guide.alternative} stepIds={false} />}
         <PdfinoWay pdfino={guide.pdfino} badgeAlt={ui.badgeAlt} />

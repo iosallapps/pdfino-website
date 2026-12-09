@@ -29,13 +29,13 @@ export default function GuidesIndexPage({ lang }: { lang: GuideLang }) {
           </ol>
         </nav>
         <LanguageSwitcher current={lang} label={ui.language} translations={indexTranslations()} />
-        <header className="guide-head">
+        <div className="guide-head">
           <span className="section-label">{ui.guides}</span>
           <h1>
             <Highlighted text={index.h1} />
           </h1>
           <p className="guide-lead">{index.lead}</p>
-        </header>
+        </div>
         <GuideCards guides={guides} lang={lang} readLabel={ui.readGuide} headingLevel="h2" />
       </div>
       <CTA copy={{ title: ui.ctaTitle, lead: ui.ctaLead, badgeAlt: ui.badgeAlt }} />
