@@ -93,7 +93,7 @@ const EN_UI: GuideUi = {
   getApp: "Get the app",
   badgeAlt: "Download on the App Store",
   homeLabel: "Pdfino home",
-  ctaTitle: "Put 39 PDF tools **in your pocket.**",
+  ctaTitle: "Put 41 tools **in your pocket.**",
   ctaLead: "Free to download. No account to create.",
   footerBlurb: "PDF tools for iPhone and iPad. Your documents stay on your device.",
   legal: "Legal",

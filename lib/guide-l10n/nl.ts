@@ -25,7 +25,7 @@ export const nl: GuideLocaleContent = {
     getApp: "Download de app",
     badgeAlt: "Download in de App Store",
     homeLabel: "Pdfino, startpagina",
-    ctaTitle: "39 pdf-tools **in je broekzak.**",
+    ctaTitle: "41 tools **in je broekzak.**",
     ctaLead: "Gratis te downloaden. Geen account nodig.",
     footerBlurb: "Pdf-tools voor iPhone en iPad. Je documenten blijven op je apparaat.",
     legal: "Juridisch",

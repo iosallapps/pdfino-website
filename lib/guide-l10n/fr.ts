@@ -27,7 +27,7 @@ export const fr: GuideLocaleContent = {
     getApp: "Télécharger l’app",
     badgeAlt: "Télécharger dans l’App Store",
     homeLabel: "Pdfino, accueil",
-    ctaTitle: "39 outils PDF **dans votre poche.**",
+    ctaTitle: "41 outils **dans votre poche.**",
     ctaLead: "Téléchargement gratuit. Aucun compte à créer.",
     footerBlurb: "Des outils PDF pour iPhone et iPad. Vos documents restent sur votre appareil.",
     legal: "Informations légales",

@@ -27,7 +27,7 @@ export const tr: GuideLocaleContent = {
     getApp: "Uygulamayı indir",
     badgeAlt: "App Store’dan indirin",
     homeLabel: "Pdfino, ana sayfa",
-    ctaTitle: "39 PDF aracı **cebinizde.**",
+    ctaTitle: "41 araç **cebinizde.**",
     ctaLead: "İndirmesi ücretsiz. Hesap açmanız gerekmez.",
     footerBlurb: "iPhone ve iPad için PDF araçları. Belgeleriniz cihazınızda kalır.",
     legal: "Yasal",

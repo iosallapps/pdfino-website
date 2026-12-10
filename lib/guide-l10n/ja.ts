@@ -26,7 +26,7 @@ export const ja: GuideLocaleContent = {
     getApp: "アプリを入手",
     badgeAlt: "App Storeからダウンロード",
     homeLabel: "Pdfino ホーム",
-    ctaTitle: "39個のPDFツールを、ポケットに。",
+    ctaTitle: "41個のツールを、ポケットに。",
     ctaLead: "ダウンロードは無料。アカウント登録は不要です。",
     footerBlurb: "iPhoneとiPad向けのPDFツール。書類はデバイスの中にとどまります。",
     legal: "法的情報",

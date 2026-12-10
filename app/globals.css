@@ -81,9 +81,9 @@ section { position: relative; }
 section[id] { scroll-margin-top: 80px; }
 
 /* ---------- header ---------- */
-header { position: sticky; top: 0; z-index: 50; padding: 14px 0; transition: background .3s var(--ease); }
-header.is-scrolled, header.menu-open { background: rgba(20, 7, 13, .78); -webkit-backdrop-filter: blur(18px); backdrop-filter: blur(18px); }
-header .container { display: flex; align-items: center; gap: 20px; }
+.site-header { position: sticky; top: 0; z-index: 50; padding: 14px 0; transition: background .3s var(--ease); }
+.site-header.is-scrolled, .site-header.menu-open { background: rgba(20, 7, 13, .78); -webkit-backdrop-filter: blur(18px); backdrop-filter: blur(18px); }
+.site-header .container { display: flex; align-items: center; gap: 20px; }
 .logo { display: inline-flex; align-items: center; gap: 12px; font-weight: 600; font-size: 24px; letter-spacing: -.02em; text-decoration: none; margin-right: auto; }
 .logo img { width: 38px; height: 38px; border-radius: 22.5%; box-shadow: 0 4px 14px rgba(0,0,0,.35); }
 .nav-links {
@@ -348,9 +348,9 @@ footer { position: relative; margin-top: 20px; background: rgba(12, 3, 8, .6); b
 @media (max-width: 900px) {
   :root { --gutter: 24px; }
   .mobile-menu-btn { display: grid; }
-  header nav { position: absolute; left: 16px; right: 16px; top: calc(100% + 4px); }
+  .site-header nav { position: absolute; left: 16px; right: 16px; top: calc(100% + 4px); }
   .nav-links { display: none; flex-direction: column; align-items: stretch; gap: 2px; padding: 10px; border-radius: 22px; background: rgb(28, 8, 20); }
-  header.menu-open .nav-links { display: flex; }
+  .site-header.menu-open .nav-links { display: flex; }
   .nav-links a { padding: 13px 16px; font-size: 17px; border-radius: 14px; }
   .nav-cta { display: none; }
   .hero .container { grid-template-columns: 1fr; }
@@ -397,7 +397,7 @@ footer { position: relative; margin-top: 20px; background: rgba(12, 3, 8, .6); b
   .tools-grid, .privacy-card, .faq-list { margin-left: -12px; margin-right: -12px; }
 }
 @media (max-width: 900px), (hover: none) {
-  header.is-scrolled, header.menu-open { -webkit-backdrop-filter: none; backdrop-filter: none; background: rgba(20, 7, 13, .94); }
+  .site-header.is-scrolled, .site-header.menu-open { -webkit-backdrop-filter: none; backdrop-filter: none; background: rgba(20, 7, 13, .94); }
 }
 .nav-links a.lang-switch { border: 1px solid var(--glass-line); }
 

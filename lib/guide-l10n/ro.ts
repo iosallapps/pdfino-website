@@ -25,7 +25,7 @@ export const ro: GuideLocaleContent = {
     getApp: "Descarcă aplicația",
     badgeAlt: "Descarcă din App Store",
     homeLabel: "Pdfino, pagina principală",
-    ctaTitle: "Ia 39 de instrumente PDF **în buzunar.**",
+    ctaTitle: "Ia 41 de instrumente **în buzunar.**",
     ctaLead: "Gratuit la descărcare. Fără cont de creat.",
     footerBlurb: "Instrumente PDF pentru iPhone și iPad. Documentele tale rămân pe dispozitiv.",
     legal: "Legal",

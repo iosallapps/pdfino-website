@@ -24,7 +24,7 @@ export default function Header({ homePath, homeLabel, menuLabel, getApp, items }
   }, []);
 
   return (
-    <header className={`${scrolled ? "is-scrolled" : ""} ${open ? "menu-open" : ""}`.trim()}>
+    <header className={`site-header ${scrolled ? "is-scrolled" : ""} ${open ? "menu-open" : ""}`.trim()}>
       <div className="container">
         <BrandMark href={homePath} label={homeLabel} />
         <button

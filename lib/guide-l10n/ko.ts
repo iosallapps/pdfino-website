@@ -26,7 +26,7 @@ export const ko: GuideLocaleContent = {
     getApp: "앱 받기",
     badgeAlt: "App Store에서 다운로드",
     homeLabel: "Pdfino 홈",
-    ctaTitle: "PDF 도구 39개를 주머니 속에.",
+    ctaTitle: "도구 41개를 주머니 속에.",
     ctaLead: "다운로드는 무료예요. 계정을 만들 필요도 없어요.",
     footerBlurb: "iPhone과 iPad를 위한 PDF 도구. 문서는 기기 안에 그대로 있어요.",
     legal: "법적 고지",

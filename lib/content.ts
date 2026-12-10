@@ -70,7 +70,7 @@ export const COPY: Record<Lang, Copy> = {
     seo: {
       title: "Pdfino: Compress PDF File Size, Sign and Scan PDFs",
       description:
-        "Compress PDF file size, sign, scan, merge and split PDFs on your iPhone or iPad with Pdfino. 39 tools, nothing uploaded, no account. Free on iPhone.",
+        "Compress PDF file size, sign, scan, merge and split PDFs on your iPhone or iPad with Pdfino. 41 tools, nothing uploaded, no account. Free on iPhone.",
       ogLocale: "en_US",
       ogAlt: "The Pdfino app icon and Pdfino on iPhone",
       keywords: ["compress PDF", "reduce PDF file size", "sign PDF", "scan to PDF", "merge PDF", "split PDF", "PDF editor", "iPhone", "iPad"],
@@ -102,15 +102,15 @@ export const COPY: Record<Lang, Copy> = {
     hero: {
       eyebrow: "PDF tools for iPhone and iPad",
       title: "Shrink, scan and sign PDFs. **Right on your device.**",
-      lead: "Pdfino helps you compress PDF file size when a PDF is too big to email, then does the other 38 jobs too: scan, merge, split, sign, fill, protect, redact and convert. No file is uploaded, and there is no account to create.",
-      facts: ["39 PDF tools", "Nothing uploaded", "No account", "iPhone and iPad"],
+      lead: "Pdfino helps you compress PDF file size when a PDF is too big to email, then does the other 40 jobs too: scan, merge, split, sign, fill, protect, redact and convert. No file is uploaded, and there is no account to create.",
+      facts: ["41 tools", "Nothing uploaded", "No account", "iPhone and iPad"],
       altScan: "The Scan tab in Pdfino, the PDF scanner for iPhone",
       altHome: "Pdfino's Tools home with recent files and the most popular PDF tools",
       altCompress: "A finished PDF compression in Pdfino",
     },
     tools: {
       eyebrow: "All tools",
-      title: (count) => `${count} PDF tools, **one app.**`,
+      title: (count) => `${count} tools, **one app.**`,
       lead: "Grouped the way you find them in the app. Search covers every tool, and History remembers every job.",
     },
     showcases: [
@@ -169,7 +169,7 @@ export const COPY: Record<Lang, Copy> = {
       {
         question: "Is Pdfino free?",
         answer:
-          "Yes. Every tool is free once a day, and Annotate, Fill Forms, Redact, Translate and Compare have no daily limit. Compression works from its own allowance of ten, and a short video adds three more or unlocks everything for 24 hours. A subscription removes the limits and the ads; the App Store shows its price for your region.",
+          "Yes. Every tool is free once a day, and Annotate, Redact, Translate and Compare have no daily limit. Compression works from its own allowance of ten, and a short video adds three more, or once a week unlocks everything for 24 hours. A subscription or a one time purchase removes the limits and the ads; the App Store shows the prices for your region.",
       },
       {
         question: "Are my files uploaded anywhere?",
@@ -184,12 +184,12 @@ export const COPY: Record<Lang, Copy> = {
       {
         question: "Which files can it work with?",
         answer:
-          "PDF files, plus images in JPEG, PNG and HEIC. Word documents, Markdown, HTML and live web pages convert into PDFs, and any PDF can be exported as PNG or JPEG.",
+          "PDF files, plus images in JPEG, PNG and HEIC, and videos to make smaller. Word documents, Markdown, HTML and live web pages convert into PDFs, and any PDF can be exported as PNG or JPEG.",
       },
       { question: "How do I cancel a subscription?", answer: "Open Settings on your iPhone or iPad, tap your name, then Subscriptions." },
       { question: "How do I get help?", answer: `Write to ${SITE.supportEmail} and we will get back to you.` },
     ],
-    cta: { title: "Put 39 PDF tools **in your pocket.**", lead: "Free to download. No account to create." },
+    cta: { title: "Put 41 tools **in your pocket.**", lead: "Free to download. No account to create." },
     toolSections: {},
   },
   ro: {
@@ -198,7 +198,7 @@ export const COPY: Record<Lang, Copy> = {
     seo: {
       title: "Pdfino: Comprimă PDF, Scaner și Semnătură Electronică",
       description:
-        "Comprimă PDF-uri, semnează, scanează, îmbină și împarte documente pe iPhone sau iPad cu Pdfino. 39 de instrumente, nimic încărcat, fără cont. Gratuit pe iPhone.",
+        "Comprimă PDF-uri, semnează, scanează, îmbină și împarte documente pe iPhone sau iPad cu Pdfino. 41 de instrumente, nimic încărcat, fără cont. Gratuit pe iPhone.",
       ogLocale: "ro_RO",
       ogAlt: "Iconița aplicației Pdfino și Pdfino pe iPhone",
       keywords: ["comprimă PDF", "scanare PDF", "semnătură PDF", "îmbină PDF", "împarte PDF", "editor PDF", "convertor PDF", "iPhone", "iPad"],
@@ -210,7 +210,7 @@ export const COPY: Record<Lang, Copy> = {
       menu: "Deschide meniul",
       homeLabel: "Pdfino, pagina principală",
       badgeAlt: "Descarcă din App Store",
-      seeTools: (count) => `Vezi toate cele ${count} instrumente`,
+      seeTools: (count) => `Vezi toate cele ${count} de instrumente`,
       glance: "Pe scurt",
       readPrivacy: "Citește politica de confidențialitate",
       footerBlurb: "Instrumente PDF pentru iPhone și iPad. Documentele tale rămân pe dispozitiv.",
@@ -230,15 +230,15 @@ export const COPY: Record<Lang, Copy> = {
     hero: {
       eyebrow: "Instrumente PDF pentru iPhone și iPad",
       title: "Comprimă, scanează și semnează PDF-uri. **Direct pe dispozitiv.**",
-      lead: "Pdfino te ajută să comprimi un PDF prea mare pentru e-mail, apoi face și celelalte 38 de lucruri: scanează, îmbină, împarte, semnează, completează, protejează, cenzurează și convertește. Niciun fișier nu se încarcă și nu trebuie să creezi un cont.",
-      facts: ["39 de instrumente PDF", "Nimic încărcat", "Fără cont", "iPhone și iPad"],
+      lead: "Pdfino te ajută să comprimi un PDF prea mare pentru e-mail, apoi face și celelalte 40 de lucruri: scanează, îmbină, împarte, semnează, completează, protejează, cenzurează și convertește. Niciun fișier nu se încarcă și nu trebuie să creezi un cont.",
+      facts: ["41 de instrumente", "Nimic încărcat", "Fără cont", "iPhone și iPad"],
       altScan: "Fila Scanare din Pdfino, scanerul PDF pentru iPhone",
       altHome: "Ecranul principal Instrumente din Pdfino, cu fișiere recente și cele mai folosite instrumente PDF",
       altCompress: "O comprimare PDF terminată în Pdfino",
     },
     tools: {
       eyebrow: "Toate instrumentele",
-      title: (count) => `${count} de instrumente PDF, **o singură aplicație.**`,
+      title: (count) => `${count} de instrumente, **o singură aplicație.**`,
       lead: "Grupate așa cum le găsești în aplicație. Căutarea cuprinde fiecare instrument, iar Istoricul ține minte fiecare lucrare.",
     },
     showcases: [
@@ -297,7 +297,7 @@ export const COPY: Record<Lang, Copy> = {
       {
         question: "Este Pdfino gratuit?",
         answer:
-          "Da. Fiecare instrument este gratuit o dată pe zi, iar Adnotează, Completează formulare, Cenzurează, Tradu și Compară nu au limită zilnică. Comprimarea folosește o alocare proprie de zece, iar un scurt videoclip adaugă încă trei sau deblochează totul pentru 24 de ore. Un abonament elimină limitele și reclamele; App Store afișează prețul pentru regiunea ta.",
+          "Da. Fiecare instrument este gratuit o dată pe zi, iar Adnotează, Cenzurează, Tradu și Compară nu au limită zilnică. Comprimarea folosește o alocare proprie de zece, iar un scurt videoclip adaugă încă trei sau, o dată pe săptămână, deblochează totul pentru 24 de ore. Un abonament sau o achiziție unică elimină limitele și reclamele; App Store afișează prețurile pentru regiunea ta.",
       },
       {
         question: "Fișierele mele sunt încărcate undeva?",
@@ -312,38 +312,51 @@ export const COPY: Record<Lang, Copy> = {
       {
         question: "Cu ce fișiere poate lucra?",
         answer:
-          "Fișiere PDF, plus imagini JPEG, PNG și HEIC. Documentele Word, Markdown, HTML și paginile web se convertesc în PDF, iar orice PDF poate fi exportat ca PNG sau JPEG.",
+          "Fișiere PDF, plus imagini JPEG, PNG și HEIC și videoclipuri de micșorat. Documentele Word, Markdown, HTML și paginile web se convertesc în PDF, iar orice PDF poate fi exportat ca PNG sau JPEG.",
       },
       { question: "Cum anulez un abonament?", answer: "Deschide Setări pe iPhone sau iPad, atinge numele tău, apoi Abonamente." },
       { question: "Cum primesc ajutor?", answer: `Scrie-ne la ${SITE.supportEmail} și îți răspundem.` },
     ],
-    cta: { title: "Ia 39 de instrumente PDF **în buzunar.**", lead: "Gratuit la descărcare. Fără cont de creat." },
+    cta: { title: "Ia 41 de instrumente **în buzunar.**", lead: "Gratuit la descărcare. Fără cont de creat." },
     toolSections: {
-      "Compress, merge and split": {
-        title: "Comprimă, îmbină și împarte",
-        tools: { "Compress PDF": "Comprimă PDF", "Merge PDFs": "Îmbină PDF-uri", "Split PDF": "Împarte PDF" },
+      Compress: {
+        title: "Comprimă",
+        tools: {
+          "Compress PDF": "Comprimă PDF",
+          "Compress Video": "Comprimă videoclipul",
+          "Compress Image": "Comprimă imaginea",
+          "Optimize PDF": "Optimizează PDF",
+          "Repair PDF": "Repară PDF",
+        },
       },
       Convert: {
         title: "Convertește",
         tools: {
-          "Scan PDF": "Scanează PDF",
-          "Scan QR Code": "Scanează cod QR",
-          "PDF to Images": "PDF în imagini",
-          "Images to PDF": "Imagini în PDF",
-          "URL to PDF": "URL în PDF",
           "Word to PDF": "Word în PDF",
-          "Markdown to PDF": "Markdown în PDF",
+          "Images to PDF": "Imagini în PDF",
+          "PDF to Images": "PDF în imagini",
+          "URL to PDF": "URL în PDF",
           "HTML to PDF": "HTML în PDF",
+          "Markdown to PDF": "Markdown în PDF",
         },
       },
-      "Page Tools": {
-        title: "Instrumente pentru pagini",
+      "Scan & OCR": {
+        title: "Scanare și OCR",
         tools: {
+          "Scan PDF": "Scanează PDF",
+          "Scan QR Code": "Scanează cod QR",
+          "OCR PDF": "OCR PDF",
+          "Extract Text": "Extrage text",
+        },
+      },
+      Organize: {
+        title: "Organizare",
+        tools: {
+          "Merge PDFs": "Îmbină PDF-uri",
+          "Split PDF": "Împarte PDF",
           "Reorder Pages": "Reordonează paginile",
           "Rotate PDF": "Rotește PDF",
-          "Extract Text": "Extrage text",
           "Crop PDF": "Decupează PDF",
-          "Page Numbers": "Numere de pagină",
           "Extract Pages": "Extrage paginile",
           "Delete Pages": "Șterge pagini",
           "Duplicate Pages": "Duplică paginile",
@@ -352,17 +365,20 @@ export const COPY: Record<Lang, Copy> = {
           "Resize Pages": "Redimensionează paginile",
         },
       },
-      "Edit & Annotate": {
-        title: "Editează și adnotează",
+      "Edit & Sign": {
+        title: "Editare și semnare",
         tools: {
-          "Annotate PDF": "Adnotează PDF",
+          "E-Sign PDF": "Semnează electronic PDF",
           "Fill Forms": "Completează formulare",
-          "Flatten PDF": "Aplatizează PDF",
+          "Annotate PDF": "Adnotează PDF",
           Watermark: "Filigran",
-          "Redact PDF": "Cenzurează PDF",
+          "Page Numbers": "Numere de pagină",
           "Headers & Footers": "Anteturi și subsoluri",
           "Add Bookmarks": "Adaugă marcaje",
+          "Redact PDF": "Cenzurează PDF",
+          "Flatten PDF": "Aplatizează PDF",
           "Compare PDFs": "Compară PDF-uri",
+          "Translate PDF": "Tradu PDF",
         },
       },
       Security: {
@@ -370,14 +386,9 @@ export const COPY: Record<Lang, Copy> = {
         tools: {
           "Protect PDF": "Protejează PDF",
           "Unlock PDF": "Deblochează PDF",
-          "E-Sign PDF": "Semnează electronic PDF",
-          "Remove Metadata": "Elimină metadatele",
           "Set Permissions": "Setează permisiunile",
+          "Remove Metadata": "Elimină metadatele",
         },
-      },
-      "Text & Quality": {
-        title: "Text și calitate",
-        tools: { "Translate PDF": "Tradu PDF", "Optimize PDF": "Optimizează PDF", "Repair PDF": "Repară PDF", "OCR PDF": "OCR PDF" },
       },
     },
   },

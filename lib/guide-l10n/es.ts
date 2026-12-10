@@ -24,7 +24,7 @@ export const es: GuideLocaleContent = {
     getApp: "Obtener la app",
     badgeAlt: "Descárgala en el App Store",
     homeLabel: "Pdfino, página de inicio",
-    ctaTitle: "39 herramientas PDF **en tu bolsillo.**",
+    ctaTitle: "41 herramientas **en tu bolsillo.**",
     ctaLead: "Descarga gratuita. Sin crear ninguna cuenta.",
     footerBlurb: "Herramientas PDF para iPhone y iPad. Tus documentos se quedan en tu dispositivo.",
     legal: "Legal",
