@@ -105,7 +105,7 @@ export const COPY: Record<Lang, Copy> = {
       lead: "Pdfino helps you compress PDF file size when a PDF is too big to email, then does the other 40 jobs too: scan, merge, split, sign, fill, protect, redact and convert. No file is uploaded, and there is no account to create.",
       facts: ["41 tools", "Nothing uploaded", "No account", "iPhone and iPad"],
       altScan: "The Scan tab in Pdfino, the PDF scanner for iPhone",
-      altHome: "Pdfino's Tools home with recent files and the most popular PDF tools",
+      altHome: "Pdfino's Home tab with search, United States Forms and Quick Tools",
       altCompress: "A finished PDF compression in Pdfino",
     },
     tools: {
@@ -121,7 +121,7 @@ export const COPY: Record<Lang, Copy> = {
         body: "Import your PDFs and reduce the file size, a whole batch at a time. The result shows the real size before and after.",
         points: ["Five quality levels", "Batch compression", "Ask Siri to compress a PDF"],
         screen: "compress",
-        alt: "Pdfino compress PDF file size result: a 1.3 MB PDF reduced to 822 KB",
+        alt: "Pdfino compress PDF file size result: a 1.3 MB PDF reduced to 416 KB",
       },
       {
         id: "scan",
@@ -233,7 +233,7 @@ export const COPY: Record<Lang, Copy> = {
       lead: "Pdfino te ajută să comprimi un PDF prea mare pentru e-mail, apoi face și celelalte 40 de lucruri: scanează, îmbină, împarte, semnează, completează, protejează, cenzurează și convertește. Niciun fișier nu se încarcă și nu trebuie să creezi un cont.",
       facts: ["41 de instrumente", "Nimic încărcat", "Fără cont", "iPhone și iPad"],
       altScan: "Fila Scanare din Pdfino, scanerul PDF pentru iPhone",
-      altHome: "Ecranul principal Instrumente din Pdfino, cu fișiere recente și cele mai folosite instrumente PDF",
+      altHome: "Fila Acasă din Pdfino, cu căutare, Formulare din Statele Unite și Instrumente rapide",
       altCompress: "O comprimare PDF terminată în Pdfino",
     },
     tools: {
@@ -249,7 +249,7 @@ export const COPY: Record<Lang, Copy> = {
         body: "Importă PDF-urile și redu dimensiunea fișierului, mai multe odată. Rezultatul arată dimensiunea reală de dinainte și de după.",
         points: ["Cinci niveluri de calitate", "Comprimare în lot", "Cere-i lui Siri să comprime un PDF"],
         screen: "compress",
-        alt: "Rezultat comprimare PDF în Pdfino: un PDF de 1,3 MB redus la 822 KB",
+        alt: "Rezultat comprimare PDF în Pdfino: un PDF de 1,3 MB redus la 416 KB",
       },
       {
         id: "scan",
